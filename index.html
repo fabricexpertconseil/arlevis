@@ -192,13 +192,14 @@ nav{display:flex;flex-wrap:wrap;gap:0 22px}nav a{display:flex;align-items:center
 </div>
 <div class="rs" aria-live="polite"><b id="sa-r"></b><span id="sa-x"></span></div>
 <small><a href="cout-salarie-association.html">Explications et exemples</a>. Estimation avec des taux moyens 2026 : environ 22 % de cotisations pour un non-cadre, 25 % pour un cadre, 42 % de charges pour l’employeur. Pour le montant exact, <a href="https://mon-entreprise.urssaf.fr/simulateurs/salaire-brut-net">le simulateur de l’Urssaf</a>. <a href="paie-janvier-2027.html">La paie de janvier</a>.</small></div>
-<div id="outil-fonds" tabindex="-1"><h3>Association : combien mettre en fonds dédiés ?</h3>
+<div id="outil-fonds" tabindex="-1"><h3>Association : fonds dédiés ou produits constatés d’avance ?</h3>
 <div class="ch">
 <div><label for="fd-a">Subvention ou don reçu pour un projet précis, en euros</label><input id="fd-a" type="number" inputmode="numeric" min="0" step="1" value="10000"></div>
-<div><label for="fd-d">Déjà dépensé pour ce projet à la date de clôture</label><input id="fd-d" type="number" inputmode="numeric" min="0" step="1" value="3000"></div>
+<div><label for="fd-f">Dont la part prévue pour l’année prochaine ou plus tard, selon la convention</label><input id="fd-f" type="number" inputmode="numeric" min="0" step="1" value="0"></div>
+<div><label for="fd-d">Déjà dépensé pour la part de cette année, à la date de clôture</label><input id="fd-d" type="number" inputmode="numeric" min="0" step="1" value="3000"></div>
 </div>
 <div class="rs" aria-live="polite"><b id="fd-r"></b><span id="fd-x"></span></div>
-<small><a href="calcul-fonds-dedies-association.html">Explications et exemples</a>. La partie pas encore dépensée est mise de côté au bilan, puis reprise l’année suivante au fil des dépenses. <a href="demander-subvention-association.html">Les fonds dédiés expliqués simplement</a>.</small></div>
+<small><a href="calcul-fonds-dedies-association.html">Explications et exemples</a>. La question à se poser : pour quelle période l’argent est-il donné ? Prévu pour plus tard : produit constaté d’avance. Prévu pour cette année mais pas encore dépensé : fonds dédiés. <a href="calcul-fonds-dedies-association.html">La différence, expliquée simplement</a>.</small></div>
 <div id="outil-km" tabindex="-1"><h3>Indemnités kilométriques</h3>
 <div class="ch">
 <div><label for="ik-cv">Puissance fiscale de la voiture</label><select id="ik-cv"><option value="3">3 CV et moins</option><option value="4">4 CV</option><option value="5" selected>5 CV</option><option value="6">6 CV</option><option value="7">7 CV et plus</option></select></div>
@@ -376,11 +377,13 @@ const sa=()=>{const b=+$('sa-b').value||0,t=+$('sa-s').value/100,n=b*(1-t),c=b*1
 $('sa-r').textContent=eu(n)+' net';
 $('sa-x').textContent=` par mois environ, avant impôt à la source. Coût pour l’employeur : environ ${eu(c)} par mois, soit ${eu(c*12)} par an. Près du Smic, la réduction générale des cotisations baisse nettement ce coût.`+($('sa-t').checked?' Sans TVA, l’employeur doit aussi la taxe sur les salaires, mais une association ne la paie qu’au-delà de son abattement de 24 256 € par an.':'')};
 ['sa-b','sa-s','sa-t'].forEach(i=>$(i).addEventListener('input',sa));sa();
-const fd=()=>{const a=+$('fd-a').value||0,d=+$('fd-d').value||0,r=a-d;
-if(r>0){$('fd-r').textContent=eu(r);$('fd-x').textContent=` à mettre en fonds dédiés. Le projet ne gonfle pas le résultat de l’année : ces ${eu(r)} reviendront en recette l’an prochain, quand ils seront dépensés.`}
-else if(r===0){$('fd-r').textContent='Rien à mettre de côté';$('fd-x').textContent=' Tout a été dépensé pour le projet.'}
-else{$('fd-r').textContent='Pas de fonds dédiés';$('fd-x').textContent=` Le projet a coûté ${eu(-r)} de plus que ce qui a été reçu : l’association a financé la différence. Gardez les justificatifs pour le compte rendu.`}};
-['fd-a','fd-d'].forEach(i=>$(i).addEventListener('input',fd));fd();
+const fd=()=>{const a=+$('fd-a').value||0,f=Math.min(+$('fd-f').value||0,a),d=+$('fd-d').value||0,r=a-f-d,t=f+Math.max(r,0),p=[];
+if(f>0)p.push(`${eu(f)} en produits constatés d’avance : cet argent est prévu pour une période à venir`);
+if(r>0)p.push(`${eu(r)} en fonds dédiés : c’est l’argent de cette année pas encore dépensé`);
+if(t>0){$('fd-r').textContent=eu(t);$('fd-x').textContent=' à ne pas compter dans le résultat de l’année : '+p.join(', et ')+'.'+(r<0?` La part de cette année a coûté ${eu(-r)} de plus que prévu : l’association a financé la différence.`:'')}
+else if(r===0){$('fd-r').textContent='Rien à reporter';$('fd-x').textContent=' Tout l’argent de l’année a été dépensé pour le projet.'}
+else{$('fd-r').textContent='Rien à reporter';$('fd-x').textContent=` Le projet a coûté ${eu(-r)} de plus que ce qui a été reçu : l’association a financé la différence. Gardez les justificatifs pour le compte rendu.`}};
+['fd-a','fd-f','fd-d'].forEach(i=>$(i).addEventListener('input',fd));fd();
 }
 </script>
 <script data-goatcounter="https://arlevis-fr.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
