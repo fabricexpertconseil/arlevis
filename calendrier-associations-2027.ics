@@ -1,0 +1,166 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Arlevis//Calendrier associations 2027//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Associations 2027 (Arlevis)
+X-WR-TIMEZONE:Europe/Paris
+BEGIN:VEVENT
+UID:asso-2027-01@arlevis.fr
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Taxe sur les salaires : déclaration 2502\, si elle dépasse l’ab
+ attement
+DESCRIPTION:Seulement si la taxe de l’année dépasse l’abattement des 
+ associations (24 256 € pour les salaires de 2026). En dessous\, rien à 
+ déposer. En général au plus tard le 15 janvier.\nPlus d’informations 
+ : https://arlevis.fr/calendrier-association-2027.html\nRepères généraux
+  : vérifiez votre cas et vos statuts.
+URL:https://arlevis.fr/calendrier-association-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:asso-2027-02@arlevis.fr
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Rappel : envoyer les reçus fiscaux 2026 aux donateurs
+DESCRIPTION:Les donateurs en ont besoin pour leur déclaration de revenus\,
+  au printemps.\nPlus d’informations : https://arlevis.fr/calendrier-asso
+ ciation-2027.html\nRepères généraux : vérifiez votre cas et vos statut
+ s.
+URL:https://arlevis.fr/calendrier-association-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:asso-2027-03@arlevis.fr
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Rappel : préparer les comptes 2026 et trier les subventions
+DESCRIPTION:Part prévue pour 2027 (produit constaté d’avance) et part d
+ e 2026 pas encore dépensée (fonds dédiés).\nPlus d’informations : ht
+ tps://arlevis.fr/calendrier-association-2027.html\nRepères généraux : v
+ érifiez votre cas et vos statuts.
+URL:https://arlevis.fr/calendrier-association-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:asso-2027-04@arlevis.fr
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Rappel : déposer les demandes de subvention 2027
+DESCRIPTION:Sur Le Compte Asso ou avec le Cerfa 12156. Les collectivités v
+ otent leur budget au plus tard vers la mi-avril.\nPlus d’informations : 
+ https://arlevis.fr/calendrier-association-2027.html\nRepères généraux :
+  vérifiez votre cas et vos statuts.
+URL:https://arlevis.fr/calendrier-association-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:asso-2027-05@arlevis.fr
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Rappel : arrêter les comptes et convoquer l’assemblée général
+ e
+DESCRIPTION:Dans les délais prévus par vos statuts.\nPlus d’information
+ s : https://arlevis.fr/calendrier-association-2027.html\nRepères généra
+ ux : vérifiez votre cas et vos statuts.
+URL:https://arlevis.fr/calendrier-association-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:asso-2027-06@arlevis.fr
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Repère : vote des budgets des collectivités
+DESCRIPTION:Relancez les demandes de subvention en attente.\nPlus d’infor
+ mations : https://arlevis.fr/calendrier-association-2027.html\nRepères g
+ énéraux : vérifiez votre cas et vos statuts.
+URL:https://arlevis.fr/calendrier-association-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:asso-2027-07@arlevis.fr
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270505
+SUMMARY:Date limite : déclaration des dons aux impôts
+DESCRIPTION:Pour une clôture au 31 décembre 2026\, si l’association a d
+ élivré des reçus fiscaux : nombre de reçus et montant total\, en ligne
+ . Même date pour la déclaration 2070 en cas de revenus de location ou de
+  certains placements.\nPlus d’informations : https://arlevis.fr/calendri
+ er-association-2027.html\nRepères généraux : vérifiez votre cas et vos
+  statuts.
+URL:https://arlevis.fr/calendrier-association-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:asso-2027-08@arlevis.fr
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:Rappel : vérifier les dates des comptes rendus de subvention
+DESCRIPTION:Chaque financeur a sa propre date\, écrite dans sa convention.
+ \nPlus d’informations : https://arlevis.fr/calendrier-association-2027.h
+ tml\nRepères généraux : vérifiez votre cas et vos statuts.
+URL:https://arlevis.fr/calendrier-association-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:asso-2027-09@arlevis.fr
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Rappel : point sur le budget à mi-année
+DESCRIPTION:Plus de 153 000 € de subventions ou de dons par an : publier 
+ les comptes au Journal officiel dans les 3 mois après l’assemblée.\nPl
+ us d’informations : https://arlevis.fr/calendrier-association-2027.html\
+ nRepères généraux : vérifiez votre cas et vos statuts.
+URL:https://arlevis.fr/calendrier-association-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:asso-2027-10@arlevis.fr
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+SUMMARY:Rappel : appels à projets et dates de dépôt pour 2028
+DESCRIPTION:Repérez les appels à projets des fondations et les calendrier
+ s des financeurs.\nPlus d’informations : https://arlevis.fr/calendrier-a
+ ssociation-2027.html\nRepères généraux : vérifiez votre cas et vos sta
+ tuts.
+URL:https://arlevis.fr/calendrier-association-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:asso-2027-11@arlevis.fr
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20271102
+DTEND;VALUE=DATE:20271103
+SUMMARY:Rappel : préparer le budget 2028 et la campagne de dons
+DESCRIPTION:Rappelez aux donateurs la réduction d’impôt de 66 %\, ou 75
+  % selon l’association.\nPlus d’informations : https://arlevis.fr/cale
+ ndrier-association-2027.html\nRepères généraux : vérifiez votre cas et
+  vos statuts.
+URL:https://arlevis.fr/calendrier-association-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:asso-2027-12@arlevis.fr
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:Clôture : caisse\, stock\, subventions à trier
+DESCRIPTION:Compter la caisse et le stock. Lister les subventions pas encor
+ e dépensées. Les dons comptent à la date du versement.\nPlus d’inform
+ ations : https://arlevis.fr/calendrier-association-2027.html\nRepères gé
+ néraux : vérifiez votre cas et vos statuts.
+URL:https://arlevis.fr/calendrier-association-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
