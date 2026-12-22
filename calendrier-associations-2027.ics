@@ -36,6 +36,21 @@ END:VEVENT
 BEGIN:VEVENT
 UID:asso-2027-03@arlevis.fr
 DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Rappel : faire le point TVA de 2026
+DESCRIPTION:Ventes\, buvette\, prestations\, nouvelles activités payantes 
+ : l’association reste-t-elle sous le seuil de franchise (81 051 € en 2
+ 026) et hors TVA ? Test gratuit : https://arlevis.fr/franchise-impots-comm
+ erciaux-association.html\nPlus d’informations : https://arlevis.fr/calen
+ drier-association-2027.html\nRepères généraux : vérifiez votre cas et 
+ vos statuts.
+URL:https://arlevis.fr/calendrier-association-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:asso-2027-04@arlevis.fr
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Rappel : préparer les comptes 2026 et trier les subventions
@@ -47,7 +62,7 @@ URL:https://arlevis.fr/calendrier-association-2027.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:asso-2027-04@arlevis.fr
+UID:asso-2027-05@arlevis.fr
 DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
@@ -60,7 +75,7 @@ URL:https://arlevis.fr/calendrier-association-2027.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:asso-2027-05@arlevis.fr
+UID:asso-2027-06@arlevis.fr
 DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
@@ -75,7 +90,7 @@ URL:https://arlevis.fr/calendrier-association-2027.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:asso-2027-06@arlevis.fr
+UID:asso-2027-07@arlevis.fr
 DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
@@ -88,7 +103,7 @@ URL:https://arlevis.fr/calendrier-association-2027.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:asso-2027-07@arlevis.fr
+UID:asso-2027-08@arlevis.fr
 DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270416
@@ -100,7 +115,7 @@ URL:https://arlevis.fr/calendrier-association-2027.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:asso-2027-08@arlevis.fr
+UID:asso-2027-09@arlevis.fr
 DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270504
 DTEND;VALUE=DATE:20270505
@@ -113,7 +128,7 @@ URL:https://arlevis.fr/calendrier-association-2027.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:asso-2027-09@arlevis.fr
+UID:asso-2027-10@arlevis.fr
 DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270519
 DTEND;VALUE=DATE:20270520
@@ -128,7 +143,7 @@ URL:https://arlevis.fr/calendrier-association-2027.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:asso-2027-10@arlevis.fr
+UID:asso-2027-11@arlevis.fr
 DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
@@ -141,7 +156,7 @@ URL:https://arlevis.fr/calendrier-association-2027.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:asso-2027-11@arlevis.fr
+UID:asso-2027-12@arlevis.fr
 DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270601
 DTEND;VALUE=DATE:20270602
@@ -153,7 +168,7 @@ URL:https://arlevis.fr/calendrier-association-2027.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:asso-2027-12@arlevis.fr
+UID:asso-2027-13@arlevis.fr
 DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270701
 DTEND;VALUE=DATE:20270702
@@ -166,7 +181,7 @@ URL:https://arlevis.fr/calendrier-association-2027.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:asso-2027-13@arlevis.fr
+UID:asso-2027-14@arlevis.fr
 DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270915
 DTEND;VALUE=DATE:20270916
@@ -179,7 +194,7 @@ URL:https://arlevis.fr/calendrier-association-2027.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:asso-2027-14@arlevis.fr
+UID:asso-2027-15@arlevis.fr
 DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20271102
 DTEND;VALUE=DATE:20271103
@@ -192,7 +207,7 @@ URL:https://arlevis.fr/calendrier-association-2027.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:asso-2027-15@arlevis.fr
+UID:asso-2027-16@arlevis.fr
 DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20271231
 DTEND;VALUE=DATE:20280101
