@@ -64,16 +64,31 @@ UID:asso-2027-05@arlevis.fr
 DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
-SUMMARY:Rappel : arrêter les comptes et convoquer l’assemblée général
- e
-DESCRIPTION:Dans les délais prévus par vos statuts.\nPlus d’information
- s : https://arlevis.fr/calendrier-association-2027.html\nRepères généra
- ux : vérifiez votre cas et vos statuts.
+SUMMARY:Rappel : derniers arbitrages et budget prévu face au réalisé 202
+ 6
+DESCRIPTION:Subventions à reporter\, factures à rattacher. Comparez le bu
+ dget et le réalisé\, projet par projet\, pour repérer les écarts à ex
+ pliquer. Puis arrêtez les comptes en bureau ou en conseil.\nPlus d’info
+ rmations : https://arlevis.fr/calendrier-association-2027.html\nRepères g
+ énéraux : vérifiez votre cas et vos statuts.
 URL:https://arlevis.fr/calendrier-association-2027.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:asso-2027-06@arlevis.fr
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Rappel : préparer et convoquer l’assemblée générale
+DESCRIPTION:Rapport moral\, rapport financier\, budget 2027\, affectation d
+ u résultat. Convocation dans les délais des statuts.\nPlus d’informati
+ ons : https://arlevis.fr/calendrier-association-2027.html\nRepères géné
+ raux : vérifiez votre cas et vos statuts.
+URL:https://arlevis.fr/calendrier-association-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:asso-2027-07@arlevis.fr
 DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270416
@@ -85,22 +100,48 @@ URL:https://arlevis.fr/calendrier-association-2027.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:asso-2027-07@arlevis.fr
+UID:asso-2027-08@arlevis.fr
 DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270504
 DTEND;VALUE=DATE:20270505
 SUMMARY:Date limite : déclaration des dons aux impôts
 DESCRIPTION:Pour une clôture au 31 décembre 2026\, si l’association a d
  élivré des reçus fiscaux : nombre de reçus et montant total\, en ligne
- . Même date pour la déclaration 2070 en cas de revenus de location ou de
-  certains placements.\nPlus d’informations : https://arlevis.fr/calendri
- er-association-2027.html\nRepères généraux : vérifiez votre cas et vos
-  statuts.
+ .\nPlus d’informations : https://arlevis.fr/calendrier-association-2027.
+ html\nRepères généraux : vérifiez votre cas et vos statuts.
 URL:https://arlevis.fr/calendrier-association-2027.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:asso-2027-08@arlevis.fr
+UID:asso-2027-09@arlevis.fr
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270519
+DTEND;VALUE=DATE:20270520
+SUMMARY:Association imposée : liasse fiscale en ligne
+DESCRIPTION:Pour une association soumise aux impôts commerciaux ou imposé
+ e sur ses revenus de patrimoine (déclaration 2070) : dépôt de la décla
+ ration de résultats\, le 4 mai sur papier\, le 19 mai en ligne. TVA annue
+ lle au régime simplifié : début mai.\nPlus d’informations : https://a
+ rlevis.fr/calendrier-association-2027.html\nRepères généraux : vérifie
+ z votre cas et vos statuts.
+URL:https://arlevis.fr/calendrier-association-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:asso-2027-10@arlevis.fr
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:Assemblée générale : date limite la plus courante
+DESCRIPTION:Six mois après la clôture : c’est la règle de nombreux sta
+ tuts\, et une obligation pour certaines associations. Vérifiez vos statut
+ s.\nPlus d’informations : https://arlevis.fr/calendrier-association-2027
+ .html\nRepères généraux : vérifiez votre cas et vos statuts.
+URL:https://arlevis.fr/calendrier-association-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:asso-2027-11@arlevis.fr
 DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270601
 DTEND;VALUE=DATE:20270602
@@ -112,7 +153,7 @@ URL:https://arlevis.fr/calendrier-association-2027.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:asso-2027-09@arlevis.fr
+UID:asso-2027-12@arlevis.fr
 DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270701
 DTEND;VALUE=DATE:20270702
@@ -125,7 +166,7 @@ URL:https://arlevis.fr/calendrier-association-2027.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:asso-2027-10@arlevis.fr
+UID:asso-2027-13@arlevis.fr
 DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270915
 DTEND;VALUE=DATE:20270916
@@ -138,7 +179,7 @@ URL:https://arlevis.fr/calendrier-association-2027.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:asso-2027-11@arlevis.fr
+UID:asso-2027-14@arlevis.fr
 DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20271102
 DTEND;VALUE=DATE:20271103
@@ -151,7 +192,7 @@ URL:https://arlevis.fr/calendrier-association-2027.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:asso-2027-12@arlevis.fr
+UID:asso-2027-15@arlevis.fr
 DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20271231
 DTEND;VALUE=DATE:20280101
