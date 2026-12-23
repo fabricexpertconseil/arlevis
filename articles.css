@@ -6,4 +6,9 @@
 .post .corps>ul:not([class]),.post .corps>ol{margin:14px 0;padding-left:22px}.post .corps>ul:not([class])>li,.post .corps>ol>li{margin:8px 0;font-size:18px}
 .post .corps>ul>li::marker,.post .corps>ol>li::marker{color:#b8975a}
 .afaire>h3{color:light-dark(#7d5f2c,#cfb07a)}
-@media(min-width:700px){.post .corps>p:not(.src),.post .corps>ul:not([class])>li,.post .corps>ol>li{text-align:justify;hyphens:auto;hyphenate-limit-chars:8 4 4}}
+.post .corps>p:not(.src),.post .corps>ul:not([class])>li,.post .corps>ol>li{text-align:justify;-webkit-hyphens:auto;hyphens:auto;hyphenate-limit-chars:6 3 3;text-wrap:pretty}
+/* Téléphone : même présentation que sur ordinateur, en plus serré */
+@media(max-width:699px){.post .corps>p,.post .corps>ul:not([class])>li,.post .corps>ol>li{font-size:17px}
+.post .corps>h2{margin-top:34px;padding-top:20px}.post>header h1{font-size:32px}
+.post>header .in .ico{display:block;position:absolute;right:0;top:-10px;translate:none;width:64px;height:64px}
+footer .in>p:first-child{margin-top:0}}

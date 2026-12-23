@@ -51,7 +51,7 @@ body>header{position:relative;z-index:30}.mn{display:flex;align-items:center;pos
 .pan{position:absolute;top:calc(100% + 12px);right:0;display:flex;gap:8px 34px;padding:22px 26px 24px;background:#0b0b0c;color:#f6f4ef;border:1px solid #cfb07a66;visibility:hidden;opacity:0;transform:translateY(-6px);transition:opacity .2s,transform .2s,visibility .2s}.mn.ouv .pan{visibility:visible;opacity:1;transform:none}
 .pan p{font-size:14px;color:#cfb07a;margin:0 0 4px;white-space:nowrap}.pan a{min-height:40px!important;white-space:nowrap;font-size:16px}
 @media(max-width:1250px){.mn{position:static}.mn>button{width:20px}.pan{right:max(5vw,16px);top:calc(100% - 22px)}}
-@media(max-width:900px){.mn{position:static;flex:none}.mn>button{width:34px}.pan{left:0;right:0;top:100%;flex-direction:column;padding:18px max(5vw,16px) 24px;max-height:70vh;overflow-y:auto;border-width:1px 0}.pan a{min-height:44px!important}}
+@media(max-width:900px){nav[aria-label="Menu principal"]{gap:0 10px}nav .tel{order:0!important}.mn{position:static;flex:none}.mn>button{width:32px}.pan{left:0;right:0;top:100%;flex-direction:column;padding:18px max(5vw,16px) 24px;max-height:70vh;overflow-y:auto;border-width:1px 0}.pan a{min-height:44px!important}}
 </style>`);
 const all=[],ferme=x=>all.forEach(m=>{if(m!==x){m.classList.remove('ouv');m.querySelector('button').setAttribute('aria-expanded','false')}});
 [...nav.children].forEach((a,i)=>{const L=MENU[a.textContent.trim()];if(!L)return;
