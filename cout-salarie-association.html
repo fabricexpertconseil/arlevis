@@ -55,6 +55,7 @@ h2{font-size:clamp(35px,5.2vw,66px)}h3{font-size:25px;letter-spacing:-.005em}p{m
 #simulateurs small a{color:inherit}.outils input[type=date]{width:100%;min-height:50px;padding:11px 13px;font:17px/1.4 "Hanken Grotesk","Segoe UI",Arial,sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--ink);border-radius:0}
 .duoblog .une{align-self:start;justify-content:flex-start}@media(min-width:900px){.duoblog .une{position:sticky;top:24px}}.une .ico{width:96px;height:96px;margin-bottom:6px}</style>
 <style id="solo">.outils.solo{margin:28px 0 36px;grid-template-columns:1fr!important}.outils.solo>div{background:var(--jaune)}.outils.solo h3{margin-top:0}.outils.solo small a{color:inherit}</style>
+<style id="sal-css">.duo{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:14px 28px;margin-bottom:14px}.duo span{display:block;font-size:15px;color:var(--soft)}</style>
 </head>
 <body>
 <style>
@@ -147,7 +148,7 @@ footer{background:#0b0b0c;color:#f6f4ef;border-top:1px solid #ffffff2b;padding:3
 <div><label for="sa-s">Statut du salarié</label><select id="sa-s"><option value="22">Non-cadre</option><option value="25">Cadre</option></select></div>
 <label class="co" for="sa-t"><input type="checkbox" id="sa-t"><span>Employeur sans TVA, par exemple une association non lucrative</span></label>
 </div>
-<div class="rs" aria-live="polite"><b id="sa-r"></b><span id="sa-x"></span></div>
+<div class="rs" aria-live="polite"><div class="duo"><div><b id="sa-r"></b><span>net par mois pour le salarié, avant impôt à la source</span></div><div><b id="sa-c"></b><span>coût total par mois pour l’employeur</span></div></div><p id="sa-x"></p></div>
 <small>Estimation avec des taux moyens 2026 : environ 22 % de cotisations pour un non-cadre, 25 % pour un cadre, 42 % de charges pour l’employeur. Pour le montant exact, <a href="https://mon-entreprise.urssaf.fr/simulateurs/salaire-brut-net">le simulateur de l’Urssaf</a>. <a href="paie-janvier-2027.html">La paie de janvier</a>.</small></div></div>
 <h2>Brut, net, coût : les trois montants</h2>
 <ul><li><b>Le brut</b> : le salaire écrit dans le contrat.</li><li><b>Le net</b> : ce que touche le salarié avant l’impôt à la source, environ 78 % du brut pour un non-cadre.</li><li><b>Le coût pour l’employeur</b> : le brut plus les cotisations patronales, souvent autour de 1,4 fois le brut, nettement moins près du Smic grâce à la réduction générale des cotisations.</li></ul>
@@ -158,6 +159,8 @@ footer{background:#0b0b0c;color:#f6f4ef;border-top:1px solid #ffffff2b;padding:3
 <h2>Questions fréquentes</h2>
 <h3>Le simulateur donne-t-il le montant exact ?</h3>
 <p>Non, c’est une estimation avec des taux moyens. Pour le montant exact, ligne par ligne, utilisez le <a href="https://mon-entreprise.urssaf.fr/simulateurs/salaire-brut-net">simulateur de l’Urssaf</a>.</p>
+<h3>Que faut-il ajouter au coût affiché ?</h3>
+<p>Au moins la moitié de la mutuelle d’entreprise, et la moitié de l’abonnement de transport public du salarié : 46,70 € par mois pour un Navigo Mois toutes zones en janvier 2027. Selon la convention collective et vos choix : prévoyance, titres-restaurant, primes, indemnités. Pensez aussi à la visite médicale du travail et au matériel.</p>
 <h3>Une association peut-elle payer un salarié avec une subvention ?</h3>
 <p>Oui, si la convention le prévoit. Le poste est alors suivi dans les comptes du projet financé, et justifié dans le compte rendu.</p>
 <p class="src">Les autres outils gratuits : <a href="associations.html">le guide des associations</a> et <a href="./#simulateurs">tous les simulateurs</a>. Ces outils donnent des estimations et des repères généraux. Votre situation peut être différente.</p>
@@ -178,8 +181,8 @@ for(let i=0;i<N;i++){const f=i/N*2*Math.PI;g.beginPath();for(let t=0;t<=1440;t++
 {
 const $=id=>document.getElementById(id)||{value:'',checked:false,addEventListener(){},style:{}},eu=n=>Math.round(n).toLocaleString('fr-FR')+' €';
 const sa=()=>{const b=+$('sa-b').value||0,t=+$('sa-s').value/100,n=b*(1-t),c=b*1.42;
-$('sa-r').textContent=eu(n)+' net';
-$('sa-x').textContent=` par mois environ, avant impôt à la source. Coût pour l’employeur : environ ${eu(c)} par mois, soit ${eu(c*12)} par an. Près du Smic, la réduction générale des cotisations baisse nettement ce coût.`+($('sa-t').checked?' Sans TVA, l’employeur doit aussi la taxe sur les salaires, mais une association ne la paie qu’au-delà de son abattement de 24 256 € par an.':'')};
+$('sa-r').textContent=eu(n);$('sa-c').textContent=eu(c);
+$('sa-x').textContent=`Soit environ ${eu(c*12)} par an pour l’employeur. C’est un ordre d’idée : ajoutez selon les cas la part de la mutuelle (au moins la moitié), la moitié de l’abonnement de transport comme le Navigo, les titres-restaurant ou des primes. À l’inverse, près du Smic, la réduction générale des cotisations baisse nettement ce coût.`+($('sa-t').checked?' Sans TVA, l’employeur doit aussi la taxe sur les salaires, mais une association ne la paie qu’au-delà de son abattement de 24 256 € par an.':'')};
 ['sa-b','sa-s','sa-t'].forEach(i=>$(i).addEventListener('input',sa));sa();
 const fd=()=>{const a=+$('fd-a').value||0,f=Math.min(+$('fd-f').value||0,a),d=+$('fd-d').value||0,r=a-f-d,t=f+Math.max(r,0),p=[];
 if(f>0)p.push(`${eu(f)} en produits constatés d’avance : cet argent est prévu pour une période à venir`);
