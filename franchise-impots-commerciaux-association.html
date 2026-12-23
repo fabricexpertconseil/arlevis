@@ -134,35 +134,36 @@ input[type=text],input[type=email],select,textarea{width:100%;min-height:50px;pa
 footer{background:#0b0b0c;color:#f6f4ef;border-top:1px solid #ffffff2b;padding:36px max(5vw,16px);font-size:15px}footer .in{display:flex;flex-wrap:wrap;gap:16px 48px;justify-content:space-between}footer p{max-width:60ch}
 @media(min-width:900px){.ct .in{grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:64px}}
 .ct{border-top:1px solid #ffffff2b}.ct .mail{font:400 clamp(30px,4.4vw,58px)/1.1 "Bodoni Moda",Didot,Georgia,serif;color:#cfb07a;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.15em;overflow-wrap:anywhere}.ct .mail:hover{text-decoration-thickness:3px}</style>
+<link rel="stylesheet" href="articles.css">
 <header><div class="in">
 <a class="brand" href="./#accueil">Arlevis<small>Comptes et impôts, expliqués simplement</small></a>
 <nav aria-label="Menu principal"><a href="./#blog" aria-current="page">Le blog</a><a href="associations.html">Associations</a><a href="./#outils">Outils</a><a href="./#chiffres">Chiffres utiles</a><a href="./#apropos">À propos</a><a class="tel" href="#contact">Écrire</a></nav>
 </div></header>
 <main>
-<article class="post" id="franchise-impots-commerciaux-association"><header><div class="in"><a class="retour" href="./#simulateurs">Tous les outils</a><h1>Association : vos ventes sont-elles sous le seuil de 81 051 € sans impôt ?</h1><p>Buvette, ventes, prestations : testez si votre association reste dans la franchise des impôts commerciaux.</p><p style="font-size:15px;margin-top:16px">Outil gratuit, publié le <time datetime="2026-12-22">22 décembre 2026</time></p><svg class="ico" viewBox="0 0 120 120" width="150" height="150" aria-hidden="true" focusable="false"><defs><linearGradient id="g-seuil" gradientUnits="userSpaceOnUse" x1="10" y1="10" x2="110" y2="110"><stop offset="0" stop-color="#7d5f2c"/><stop offset=".4" stop-color="#c29a52"/><stop offset=".7" stop-color="#8f6f38"/><stop offset="1" stop-color="#b8975a"/></linearGradient></defs><g fill="none" stroke="url(#g-seuil)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M18 82a42 42 0 0 1 84 0"/><path d="M60 82L82 50"/><circle cx="60" cy="82" r="5"/><path d="M26 66l8 3M38 50l6 6M60 40v8M94 66l-8 3"/></g></svg></div></header>
-<div class="cadre"><div class="corps"><p>Changez les chiffres : le résultat se met à jour tout seul. Le calcul se fait dans votre navigateur, rien n’est enregistré.</p>
-<div class="outils solo"><div id="outil-seuil" tabindex="-1"><h3>Association : ventes sous le seuil ?</h3>
+<article class="post" id="franchise-impots-commerciaux-association"><header><div class="in"><a class="retour" href="./#simulateurs">Tous les outils</a><h1>Association : vos ventes sont-elles sous le seuil de 81 051 € sans impôt ?</h1><p>Buvette, ventes, prestations : testez si votre association reste dans la franchise des impôts commerciaux.</p><p style="font-size:15px;margin-top:16px">Outil gratuit, publié le <time datetime="2026-12-22">22 décembre 2026</time></p><svg class="ico" viewBox="0 0 120 120" width="150" height="150" aria-hidden="true" focusable="false"><defs><linearGradient id="g-seuil" gradientUnits="userSpaceOnUse" x1="10" y1="10" x2="110" y2="110"><stop offset="0" stop-color="#7d5f2c"/><stop offset=".4" stop-color="#c29a52"/><stop offset=".7" stop-color="#8f6f38"/><stop offset="1" stop-color="#b8975a"/></linearGradient></defs><g fill="none" stroke="url(#g-seuil)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M18 82a42 42 0 0 1 84 0"/><path d="M60 82L82 50"/><circle cx="60" cy="82" r="5"/><path d="M26 66l8 3M38 50l6 6M60 40v8M94 66l-8 3"/></g></svg></div></header>
+<div class="cadre"><div class="corps"><p>Changez les chiffres : le résultat se met à jour tout seul. Le calcul se fait dans votre navigateur, rien n’est enregistré.</p>
+<div class="outils solo"><div id="outil-seuil" tabindex="-1"><h3>Association : ventes sous le seuil ?</h3>
 <div class="ch">
 <div><label for="se-r">Recettes commerciales de l’année, en euros, hors six manifestations de soutien</label><input id="se-r" type="number" inputmode="numeric" min="0" step="1" value="30000"></div>
-<label class="co" for="se-g"><input type="checkbox" id="se-g" checked><span>Gestion désintéressée : dirigeants bénévoles, pas de partage des bénéfices</span></label>
+<label class="co" for="se-g"><input type="checkbox" id="se-g" checked><span>Gestion désintéressée : dirigeants bénévoles, pas de partage des bénéfices</span></label>
 <label class="co" for="se-p"><input type="checkbox" id="se-p" checked><span>Les activités non lucratives restent nettement les plus importantes</span></label>
 </div>
 <div class="rs" aria-live="polite"><b id="se-b"></b><span id="se-t"></span></div>
 <small>Seuil 2026 de la franchise des impôts commerciaux. <a href="ventes-association.html">Les trois conditions</a>, <a href="tva-association.html">la TVA des associations</a>.</small></div></div>
 <h2>La règle en trois conditions</h2>
-<p>Une association peut vendre sans payer TVA, impôt sur les sociétés et cotisation foncière des entreprises si les trois conditions sont réunies :</p>
-<ul><li><b>Une gestion désintéressée</b> : dirigeants bénévoles, ou payés dans des limites strictes, et pas de partage des bénéfices.</li><li><b>Des activités non lucratives nettement majoritaires</b> : les ventes restent accessoires.</li><li><b>Des recettes commerciales sous le seuil</b> : 81 051 € pour 2026. Les recettes de six manifestations de soutien par an, comme un loto ou un gala, ne comptent pas.</li></ul>
+<p>Une association peut vendre sans payer TVA, impôt sur les sociétés et cotisation foncière des entreprises si les trois conditions sont réunies :</p>
+<ul><li><b>Une gestion désintéressée</b> : dirigeants bénévoles, ou payés dans des limites strictes, et pas de partage des bénéfices.</li><li><b>Des activités non lucratives nettement majoritaires</b> : les ventes restent accessoires.</li><li><b>Des recettes commerciales sous le seuil</b> : 81 051 € pour 2026. Les recettes de six manifestations de soutien par an, comme un loto ou un gala, ne comptent pas.</li></ul>
 <h2>Exemple</h2>
-<p>Une association culturelle encaisse 30 000 € de billetterie et de buvette dans l’année, hors ses deux galas de soutien. Elle reste sous le seuil, avec plus de 51 000 € de marge.</p>
-<h2>Et au-dessus ?</h2>
+<p>Une association culturelle encaisse 30 000 € de billetterie et de buvette dans l’année, hors ses deux galas de soutien. Elle reste sous le seuil, avec plus de 51 000 € de marge.</p>
+<h2>Et au-dessus ?</h2>
 <p>Les activités commerciales deviennent imposables. L’association peut alors les isoler dans un secteur à part, voire les confier à une société. Un conseil est utile à ce stade. <a href="tva-association.html">La TVA des associations</a>.</p>
 <h2>Questions fréquentes</h2>
-<h3>Les ventes aux membres comptent-elles ?</h3>
-<p>Les ventes accessoires aux seuls membres sont exonérées de TVA tant qu’elles restent sous 10 % des recettes totales. <a href="ventes-association.html">Le détail</a>.</p>
-<h3>Le seuil change-t-il chaque année ?</h3>
+<h3>Les ventes aux membres comptent-elles ?</h3>
+<p>Les ventes accessoires aux seuls membres sont exonérées de TVA tant qu’elles restent sous 10 % des recettes totales. <a href="ventes-association.html">Le détail</a>.</p>
+<h3>Le seuil change-t-il chaque année ?</h3>
 <p>Oui, il est revalorisé tous les ans. Le site est mis à jour dès que le nouveau montant est publié.</p>
-<p class="src">Les autres outils gratuits : <a href="associations.html">le guide des associations</a> et <a href="./#simulateurs">tous les simulateurs</a>. Ces outils donnent des estimations et des repères généraux. Votre situation peut être différente.</p>
-<div class="suite"><a class="btn" href="associations.html">Le guide des associations</a><a class="retour" href="ventes-association.html">Lire aussi : Buvette, ventes, prestations : jusqu’où sans payer d’impôt ?</a></div></div></div></article>
+<p class="src">Les autres outils gratuits : <a href="associations.html">le guide des associations</a> et <a href="./#simulateurs">tous les simulateurs</a>. Ces outils donnent des estimations et des repères généraux. Votre situation peut être différente.</p>
+<div class="suite"><a class="btn" href="associations.html">Le guide des associations</a><a class="retour" href="ventes-association.html">Lire aussi : Buvette, ventes, prestations : jusqu’où sans payer d’impôt ?</a></div></div></div></article>
 <section class="band ct" id="contact"><div class="ros" aria-hidden="true"><canvas></canvas><canvas></canvas></div><div class="in"><div><h2>Écrire à Arlevis</h2><p style="margin-top:16px">Une erreur dans un article, une question, un sujet que vous aimeriez lire ? Écrivez, chaque message est lu.</p><p style="margin-top:12px"><b>Vous cherchez un directeur financier, un responsable financier, un contrôleur de gestion, ou même un expert-comptable pour votre association ?</b> Écrivez-nous : nous pouvons vous mettre en relation avec des professionnels du secteur associatif.</p></div>
 <div style="align-self:center"><a class="mail" href="mailto:contact@arlevis.fr">contact@arlevis.fr</a></div></div></section>
 </main>

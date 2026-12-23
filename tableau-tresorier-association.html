@@ -120,41 +120,42 @@ input[type=text],input[type=email],select,textarea{width:100%;min-height:50px;pa
 footer{background:#0b0b0c;color:#f6f4ef;border-top:1px solid #ffffff2b;padding:36px max(5vw,16px);font-size:15px}footer .in{display:flex;flex-wrap:wrap;gap:16px 48px;justify-content:space-between}footer p{max-width:60ch}
 @media(min-width:900px){.ct .in{grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:64px}}
 .ct{border-top:1px solid #ffffff2b}.ct .mail{font:400 clamp(30px,4.4vw,58px)/1.1 "Bodoni Moda",Didot,Georgia,serif;color:#cfb07a;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.15em;overflow-wrap:anywhere}.ct .mail:hover{text-decoration-thickness:3px}</style>
+<link rel="stylesheet" href="articles.css">
 <header><div class="in">
 <a class="brand" href="./#accueil">Arlevis<small>Comptes et impôts, expliqués simplement</small></a>
 <nav aria-label="Menu principal"><a href="./#blog" aria-current="page">Le blog</a><a href="associations.html">Associations</a><a href="./#outils">Outils</a><a href="./#chiffres">Chiffres utiles</a><a href="./#apropos">À propos</a><a class="tel" href="#contact">Écrire</a></nav>
 </div></header>
 <main>
-<article class="post" id="tableau-tresorier-association"><header><div class="in"><a class="retour" href="associations.html">Le guide des associations</a><h1>Tableau Excel gratuit pour gérer les comptes d’une association</h1><p>Journal, projets, budget, subventions et chiffres de l’assemblée générale : un fichier Excel prêt à l’emploi, gratuit.</p><p style="font-size:15px;margin-top:16px">Outil gratuit, publié le <time datetime="2026-12-22">22 décembre 2026</time></p><svg class="ico" viewBox="0 0 120 120" width="150" height="150" aria-hidden="true" focusable="false"><defs><linearGradient id="g-compta" gradientUnits="userSpaceOnUse" x1="10" y1="10" x2="110" y2="110"><stop offset="0" stop-color="#7d5f2c"/><stop offset=".4" stop-color="#c29a52"/><stop offset=".7" stop-color="#8f6f38"/><stop offset="1" stop-color="#b8975a"/></linearGradient></defs><g fill="none" stroke="url(#g-compta)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="22" y="22" width="76" height="76" rx="3"/><path d="M22 42h76M48 22v76M22 62h76M22 82h76"/><path d="M62 52h26M62 72h20"/></g></svg></div></header>
-<div class="cadre"><div class="corps"><p><b>Réponse courte :</b> un tableau Excel gratuit, sans inscription, pour le président, le trésorier, la direction ou toute personne qui gère les comptes d’une petite association : un journal des recettes et des dépenses, le suivi de chaque projet et de chaque subvention, le budget prévu et réalisé, et les chiffres de l’assemblée générale calculés tout seuls.</p>
+<article class="post" id="tableau-tresorier-association"><header><div class="in"><a class="retour" href="associations.html">Le guide des associations</a><h1>Tableau Excel gratuit pour gérer les comptes d’une association</h1><p>Journal, projets, budget, subventions et chiffres de l’assemblée générale : un fichier Excel prêt à l’emploi, gratuit.</p><p style="font-size:15px;margin-top:16px">Outil gratuit, publié le <time datetime="2026-12-22">22 décembre 2026</time></p><svg class="ico" viewBox="0 0 120 120" width="150" height="150" aria-hidden="true" focusable="false"><defs><linearGradient id="g-compta" gradientUnits="userSpaceOnUse" x1="10" y1="10" x2="110" y2="110"><stop offset="0" stop-color="#7d5f2c"/><stop offset=".4" stop-color="#c29a52"/><stop offset=".7" stop-color="#8f6f38"/><stop offset="1" stop-color="#b8975a"/></linearGradient></defs><g fill="none" stroke="url(#g-compta)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="22" y="22" width="76" height="76" rx="3"/><path d="M22 42h76M48 22v76M22 62h76M22 82h76"/><path d="M62 52h26M62 72h20"/></g></svg></div></header>
+<div class="cadre"><div class="corps"><p><b>Réponse courte :</b> un tableau Excel gratuit, sans inscription, pour le président, le trésorier, la direction ou toute personne qui gère les comptes d’une petite association : un journal des recettes et des dépenses, le suivi de chaque projet et de chaque subvention, le budget prévu et réalisé, et les chiffres de l’assemblée générale calculés tout seuls.</p>
 <p class="cal-btn" style="display:flex;flex-wrap:wrap;gap:12px;margin:22px 0"><a class="btn" href="tableau-tresorier-association-2027.xlsx" download="tableau-gestion-association-arlevis.xlsx">Télécharger le tableau de gestion (Excel)</a></p>
 <p style="font-size:15px;color:var(--soft)">Fichier Excel, 6 onglets. Il s’ouvre aussi avec LibreOffice ou Google Sheets (Fichier, puis Importer). Les cases à remplir sont sur fond jaune clair, tout le reste se calcule.</p>
 <h2>Ce qu’il y a dedans</h2>
 <ul>
-<li><b>Journal</b> : une ligne par mouvement d’argent, avec la catégorie, la banque ou la caisse, et le code du projet. Une ligne mal rangée, comme une dépense dans une catégorie de recette, passe en rouge.</li>
-<li><b>Projets</b> : un code par projet, son budget, et ce qui a été réellement encaissé et dépensé. Idéal pour les <a href="compte-rendu-subvention.html">comptes rendus de subvention</a>.</li>
-<li><b>Budget</b> : le prévu et le réalisé par catégorie, mis à jour au fil du journal.</li>
-<li><b>Subventions</b> : chaque financeur, sa date de compte rendu (elle passe en rouge 30 jours avant), et ce qu’il faut mettre de côté à la clôture : <a href="calcul-fonds-dedies-association.html">produit constaté d’avance ou fonds dédiés</a>. La réponse s’affiche en couleur, selon la date de clôture de l’association.</li>
-<li><b>Assemblée générale</b> : recettes et dépenses par catégorie, résultat, résultat par projet, soldes de banque et de caisse, et le contrôle avec le relevé bancaire : « Banque et tableau concordent », ou l’écart à chercher.</li>
+<li><b>Journal</b> : une ligne par mouvement d’argent, avec la catégorie, la banque ou la caisse, et le code du projet. Une ligne mal rangée, comme une dépense dans une catégorie de recette, passe en rouge.</li>
+<li><b>Projets</b> : un code par projet, son budget, et ce qui a été réellement encaissé et dépensé. Idéal pour les <a href="compte-rendu-subvention.html">comptes rendus de subvention</a>.</li>
+<li><b>Budget</b> : le prévu et le réalisé par catégorie, mis à jour au fil du journal.</li>
+<li><b>Subventions</b> : chaque financeur, sa date de compte rendu (elle passe en rouge 30 jours avant), et ce qu’il faut mettre de côté à la clôture : <a href="calcul-fonds-dedies-association.html">produit constaté d’avance ou fonds dédiés</a>. La réponse s’affiche en couleur, selon la date de clôture de l’association.</li>
+<li><b>Assemblée générale</b> : recettes et dépenses par catégorie, résultat, résultat par projet, soldes de banque et de caisse, et le contrôle avec le relevé bancaire : « Banque et tableau concordent », ou l’écart à chercher.</li>
 </ul>
-<h2>Pour qui ?</h2>
-<p>Pour la personne qui tient les comptes d’une petite association, bénévole ou salariée : trésorier, président, directeur ou assistant administratif. Il convient à une comptabilité simple, tenue au fil de l’eau. Le tableau ne remplace pas des comptes annuels complets quand ils sont obligatoires, par exemple au-delà de 153 000 € de subventions ou de dons par an. <a href="comptabilite-association.html">La méthode simple pour tenir les comptes</a>.</p>
+<h2>Pour qui ?</h2>
+<p>Pour la personne qui tient les comptes d’une petite association, bénévole ou salariée : trésorier, président, directeur ou assistant administratif. Il convient à une comptabilité simple, tenue au fil de l’eau. Le tableau ne remplace pas des comptes annuels complets quand ils sont obligatoires, par exemple au-delà de 153 000 € de subventions ou de dons par an. <a href="comptabilite-association.html">La méthode simple pour tenir les comptes</a>.</p>
 <h2>En trois gestes</h2>
 <ul>
 <li>Effacez les lignes d’exemple du journal et, en haut à droite du journal, inscrivez ce qu’il y a en banque et en caisse au début de l’exercice, et la date de clôture. Le tableau affiche ensuite la banque et la caisse du jour.</li>
 <li>Notez chaque recette et chaque dépense le jour même, avec son numéro de pièce.</li>
-<li>Une fois par mois, comparez avec le relevé de banque et cochez « Pointé ».</li>
+<li>Une fois par mois, comparez avec le relevé de banque et cochez « Pointé ».</li>
 </ul>
-<p>Pour les dates de l’année : <a href="calendrier-association-2027.html">le calendrier 2027 des associations</a>. Pour préparer le budget d’un dossier de subvention : <a href="simulateur-budget-previsionnel-association.html">le simulateur de budget</a>.</p>
+<p>Pour les dates de l’année : <a href="calendrier-association-2027.html">le calendrier 2027 des associations</a>. Pour préparer le budget d’un dossier de subvention : <a href="simulateur-budget-previsionnel-association.html">le simulateur de budget</a>.</p>
 <h2>Questions fréquentes</h2>
-<h3>Le tableau est-il vraiment gratuit ?</h3>
+<h3>Le tableau est-il vraiment gratuit ?</h3>
 <p>Oui, sans inscription et sans publicité. Vous pouvez le copier et le transmettre à la personne qui prend le relais.</p>
-<h3>Mes données sont-elles envoyées quelque part ?</h3>
-<p>Non. Le fichier reste sur votre ordinateur : rien n’est enregistré sur le site.</p>
-<h3>Peut-on suivre plusieurs projets et plusieurs subventions ?</h3>
-<p>Oui : jusqu’à 20 projets et 15 subventions, chacun avec son code. Les totaux se mettent à jour tout seuls.</p>
+<h3>Mes données sont-elles envoyées quelque part ?</h3>
+<p>Non. Le fichier reste sur votre ordinateur : rien n’est enregistré sur le site.</p>
+<h3>Peut-on suivre plusieurs projets et plusieurs subventions ?</h3>
+<p>Oui : jusqu’à 20 projets et 15 subventions, chacun avec son code. Les totaux se mettent à jour tout seuls.</p>
 <p class="src">Ce tableau donne des repères généraux pour le suivi d’une petite association. Votre situation peut être différente.</p>
-<div class="suite"><a class="btn" href="./#blog">Tous les articles</a><a class="retour" href="comptabilite-association.html">Lire aussi : Tenir les comptes d’une petite association : la méthode simple</a></div></div></div></article>
+<div class="suite"><a class="btn" href="./#blog">Tous les articles</a><a class="retour" href="comptabilite-association.html">Lire aussi : Tenir les comptes d’une petite association : la méthode simple</a></div></div></div></article>
 <section class="band ct" id="contact"><div class="ros" aria-hidden="true"><canvas></canvas><canvas></canvas></div><div class="in"><div><h2>Écrire à Arlevis</h2><p style="margin-top:16px">Une erreur dans un article, une question, un sujet que vous aimeriez lire ? Écrivez, chaque message est lu.</p><p style="margin-top:12px"><b>Vous cherchez un directeur financier, un responsable financier, un contrôleur de gestion, ou même un expert-comptable pour votre association ?</b> Écrivez-nous : nous pouvons vous mettre en relation avec des professionnels du secteur associatif.</p></div>
 <div style="align-self:center"><a class="mail" href="mailto:contact@arlevis.fr">contact@arlevis.fr</a></div></div></section>
 </main>

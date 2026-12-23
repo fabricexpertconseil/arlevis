@@ -28,6 +28,7 @@ const MENU={
  ['simulateur-budget-previsionnel-association.html','Budget prévisionnel'],
  ['calcul-fonds-dedies-association.html','Fonds dédiés ou PCA'],
  ['cout-salarie-association.html','Coût d’un salarié'],
+ ['association-but-non-lucratif.html#test','But non lucratif : le test'],
  ['franchise-impots-commerciaux-association.html','Seuil des ventes'],
  ['calcul-reduction-impot-don-association.html','Réduction d’impôt pour un don'],
  ['frais-kilometriques-benevole.html','Frais kilométriques'],

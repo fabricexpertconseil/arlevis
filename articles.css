@@ -1,0 +1,9 @@
+/* Mise en page commune des articles et des pages d'outils : titres dorés, filet, texte justifié. */
+.post .corps>h2{color:light-dark(#7d5f2c,#cfb07a);font-size:clamp(27px,3.2vw,32px);margin:46px 0 12px;padding-top:24px;border-top:1px solid #cfb07a}
+.post .corps>h3{color:light-dark(#7d5f2c,#cfb07a);margin:28px 0 6px}
+.post .corps>p,.post .corps>ul>li,.post .corps>ol>li{max-width:none}
+.post .corps>p+p{margin-top:14px}
+.post .corps>ul:not([class]),.post .corps>ol{margin:14px 0;padding-left:22px}.post .corps>ul:not([class])>li,.post .corps>ol>li{margin:8px 0;font-size:18px}
+.post .corps>ul>li::marker,.post .corps>ol>li::marker{color:#b8975a}
+.afaire>h3{color:light-dark(#7d5f2c,#cfb07a)}
+@media(min-width:700px){.post .corps>p:not(.src),.post .corps>ul:not([class])>li,.post .corps>ol>li{text-align:justify;hyphens:auto;hyphenate-limit-chars:8 4 4}}

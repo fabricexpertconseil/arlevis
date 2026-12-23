@@ -134,14 +134,15 @@ input[type=text],input[type=email],select,textarea{width:100%;min-height:50px;pa
 footer{background:#0b0b0c;color:#f6f4ef;border-top:1px solid #ffffff2b;padding:36px max(5vw,16px);font-size:15px}footer .in{display:flex;flex-wrap:wrap;gap:16px 48px;justify-content:space-between}footer p{max-width:60ch}
 @media(min-width:900px){.ct .in{grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:64px}}
 .ct{border-top:1px solid #ffffff2b}.ct .mail{font:400 clamp(30px,4.4vw,58px)/1.1 "Bodoni Moda",Didot,Georgia,serif;color:#cfb07a;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.15em;overflow-wrap:anywhere}.ct .mail:hover{text-decoration-thickness:3px}</style>
+<link rel="stylesheet" href="articles.css">
 <header><div class="in">
 <a class="brand" href="./#accueil">Arlevis<small>Comptes et impôts, expliqués simplement</small></a>
 <nav aria-label="Menu principal"><a href="./#blog" aria-current="page">Le blog</a><a href="associations.html">Associations</a><a href="./#outils">Outils</a><a href="./#chiffres">Chiffres utiles</a><a href="./#apropos">À propos</a><a class="tel" href="#contact">Écrire</a></nav>
 </div></header>
 <main>
-<article class="post" id="simulateur-budget-previsionnel-association"><header><div class="in"><a class="retour" href="./#simulateurs">Tous les outils</a><h1>Simulateur de budget prévisionnel pour une association</h1><p>Remplissez vos recettes et vos dépenses prévues : le résultat se calcule tout seul. Gratuit, sans inscription.</p><p style="font-size:15px;margin-top:16px">Outil gratuit, publié le <time datetime="2026-12-22">22 décembre 2026</time></p><svg class="ico" viewBox="0 0 120 120" width="150" height="150" aria-hidden="true" focusable="false"><defs><linearGradient id="g-budget" gradientUnits="userSpaceOnUse" x1="10" y1="10" x2="110" y2="110"><stop offset="0" stop-color="#7d5f2c"/><stop offset=".4" stop-color="#c29a52"/><stop offset=".7" stop-color="#8f6f38"/><stop offset="1" stop-color="#b8975a"/></linearGradient></defs><g fill="none" stroke="url(#g-budget)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M60 18v84M40 102h40M24 34h72"/><path d="M24 34L12 66h24zM96 34l-12 32h24z"/><path d="M12 66a12 6 0 0 0 24 0M84 66a12 6 0 0 0 24 0"/></g></svg></div></header>
-<div class="cadre"><div class="corps"><p>Changez les chiffres : le résultat se met à jour tout seul. Le calcul se fait dans votre navigateur, rien n’est enregistré.</p>
-<div class="outils solo"><div id="outil-budget" tabindex="-1"><h3>Association : budget prévisionnel</h3>
+<article class="post" id="simulateur-budget-previsionnel-association"><header><div class="in"><a class="retour" href="./#simulateurs">Tous les outils</a><h1>Simulateur de budget prévisionnel pour une association</h1><p>Remplissez vos recettes et vos dépenses prévues : le résultat se calcule tout seul. Gratuit, sans inscription.</p><p style="font-size:15px;margin-top:16px">Outil gratuit, publié le <time datetime="2026-12-22">22 décembre 2026</time></p><svg class="ico" viewBox="0 0 120 120" width="150" height="150" aria-hidden="true" focusable="false"><defs><linearGradient id="g-budget" gradientUnits="userSpaceOnUse" x1="10" y1="10" x2="110" y2="110"><stop offset="0" stop-color="#7d5f2c"/><stop offset=".4" stop-color="#c29a52"/><stop offset=".7" stop-color="#8f6f38"/><stop offset="1" stop-color="#b8975a"/></linearGradient></defs><g fill="none" stroke="url(#g-budget)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M60 18v84M40 102h40M24 34h72"/><path d="M24 34L12 66h24zM96 34l-12 32h24z"/><path d="M12 66a12 6 0 0 0 24 0M84 66a12 6 0 0 0 24 0"/></g></svg></div></header>
+<div class="cadre"><div class="corps"><p>Changez les chiffres : le résultat se met à jour tout seul. Le calcul se fait dans votre navigateur, rien n’est enregistré.</p>
+<div class="outils solo"><div id="outil-budget" tabindex="-1"><h3>Association : budget prévisionnel</h3>
 <div class="ch bu">
 <fieldset><legend>Recettes prévues, en euros</legend>
 <label>Cotisations<input type="number" min="0" step="1" value="3000" data-p></label>
@@ -158,21 +159,21 @@ footer{background:#0b0b0c;color:#f6f4ef;border-top:1px solid #ffffff2b;padding:3
 </div>
 <div class="rs" aria-live="polite"><b id="bu-b"></b><span id="bu-t"></span></div>
 <small>Le budget prévisionnel est demandé dans chaque dossier de subvention. <a href="comptabilite-association.html">Tenir les comptes d’une petite association</a>.</small></div></div>
-<h2>À quoi sert le budget prévisionnel ?</h2>
+<h2>À quoi sert le budget prévisionnel ?</h2>
 <p>C’est la liste de ce que l’association pense recevoir et dépenser sur l’année, ou sur un projet. Il est demandé dans presque tous les dossiers de subvention, et il aide le bureau à voir venir un déficit avant qu’il arrive. Il se prépare avant le début de l’année qu’il couvre, puis se vote en général en assemblée.</p>
 <h2>Comment le remplir</h2>
-<ul><li><b>Partez des comptes de l’an dernier</b> : c’est la meilleure base. Ajoutez ce qui change : un nouveau projet, une hausse de loyer, un salarié.</li><li><b>Soyez prudent sur les recettes</b> : ne comptez une subvention que si elle est probable. Une subvention demandée n’est pas une subvention obtenue.</li><li><b>N’oubliez rien dans les dépenses</b> : assurance, frais de banque, petit matériel, déplacements.</li><li><b>Un budget par projet</b> si l’association en a plusieurs : chaque financeur voudra voir celui de l’action qu’il finance. <a href="comptabilite-association.html">Le suivi par projet</a>.</li></ul>
+<ul><li><b>Partez des comptes de l’an dernier</b> : c’est la meilleure base. Ajoutez ce qui change : un nouveau projet, une hausse de loyer, un salarié.</li><li><b>Soyez prudent sur les recettes</b> : ne comptez une subvention que si elle est probable. Une subvention demandée n’est pas une subvention obtenue.</li><li><b>N’oubliez rien dans les dépenses</b> : assurance, frais de banque, petit matériel, déplacements.</li><li><b>Un budget par projet</b> si l’association en a plusieurs : chaque financeur voudra voir celui de l’action qu’il finance. <a href="comptabilite-association.html">Le suivi par projet</a>.</li></ul>
 <h2>Exemple</h2>
-<p>Un club prévoit 3 000 € de cotisations, 5 000 € de subvention municipale, 1 500 € de dons et 2 500 € de buvette, soit 12 000 € de recettes. Il prévoit 10 500 € de dépenses. Le budget laisse un excédent de 1 500 €, qui servira de réserve. Changez les chiffres dans l’outil pour voir le vôtre.</p>
+<p>Un club prévoit 3 000 € de cotisations, 5 000 € de subvention municipale, 1 500 € de dons et 2 500 € de buvette, soit 12 000 € de recettes. Il prévoit 10 500 € de dépenses. Le budget laisse un excédent de 1 500 €, qui servira de réserve. Changez les chiffres dans l’outil pour voir le vôtre.</p>
 <h2>Questions fréquentes</h2>
-<h3>Un budget de subvention doit-il être à l’équilibre ?</h3>
-<p>En principe oui : les recettes prévues couvrent exactement les dépenses de l’action. Le financeur veut voir qu’il manque précisément la somme demandée.</p>
-<h3>Faut-il compter le bénévolat dans le budget ?</h3>
+<h3>Un budget de subvention doit-il être à l’équilibre ?</h3>
+<p>En principe oui : les recettes prévues couvrent exactement les dépenses de l’action. Le financeur veut voir qu’il manque précisément la somme demandée.</p>
+<h3>Faut-il compter le bénévolat dans le budget ?</h3>
 <p>Le formulaire de demande de subvention, le <a href="https://www.service-public.gouv.fr/particuliers/vosdroits/R1271">Cerfa 12156</a>, prévoit une ligne pour les contributions en nature, dont le bénévolat. Les montrer valorise le projet.</p>
-<h3>Que faire si le budget ne tient pas en cours d’année ?</h3>
+<h3>Que faire si le budget ne tient pas en cours d’année ?</h3>
 <p>Comparez le réalisé au budget tous les trois mois. Si l’écart grandit, prévenez le bureau tout de suite, et le financeur si un projet subventionné est touché.</p>
-<p class="src">Les autres outils gratuits : <a href="associations.html">le guide des associations</a> et <a href="./#simulateurs">tous les simulateurs</a>. Ces outils donnent des estimations et des repères généraux. Votre situation peut être différente.</p>
-<div class="suite"><a class="btn" href="associations.html">Le guide des associations</a><a class="retour" href="demander-subvention-association.html">Lire aussi : Demander une subvention : à qui, comment, et comment la compter ?</a></div></div></div></article>
+<p class="src">Les autres outils gratuits : <a href="associations.html">le guide des associations</a> et <a href="./#simulateurs">tous les simulateurs</a>. Ces outils donnent des estimations et des repères généraux. Votre situation peut être différente.</p>
+<div class="suite"><a class="btn" href="associations.html">Le guide des associations</a><a class="retour" href="demander-subvention-association.html">Lire aussi : Demander une subvention : à qui, comment, et comment la compter ?</a></div></div></div></article>
 <section class="band ct" id="contact"><div class="ros" aria-hidden="true"><canvas></canvas><canvas></canvas></div><div class="in"><div><h2>Écrire à Arlevis</h2><p style="margin-top:16px">Une erreur dans un article, une question, un sujet que vous aimeriez lire ? Écrivez, chaque message est lu.</p><p style="margin-top:12px"><b>Vous cherchez un directeur financier, un responsable financier, un contrôleur de gestion, ou même un expert-comptable pour votre association ?</b> Écrivez-nous : nous pouvons vous mettre en relation avec des professionnels du secteur associatif.</p></div>
 <div style="align-self:center"><a class="mail" href="mailto:contact@arlevis.fr">contact@arlevis.fr</a></div></div></section>
 </main>

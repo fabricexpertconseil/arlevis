@@ -134,35 +134,36 @@ input[type=text],input[type=email],select,textarea{width:100%;min-height:50px;pa
 footer{background:#0b0b0c;color:#f6f4ef;border-top:1px solid #ffffff2b;padding:36px max(5vw,16px);font-size:15px}footer .in{display:flex;flex-wrap:wrap;gap:16px 48px;justify-content:space-between}footer p{max-width:60ch}
 @media(min-width:900px){.ct .in{grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:64px}}
 .ct{border-top:1px solid #ffffff2b}.ct .mail{font:400 clamp(30px,4.4vw,58px)/1.1 "Bodoni Moda",Didot,Georgia,serif;color:#cfb07a;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.15em;overflow-wrap:anywhere}.ct .mail:hover{text-decoration-thickness:3px}</style>
+<link rel="stylesheet" href="articles.css">
 <header><div class="in">
 <a class="brand" href="./#accueil">Arlevis<small>Comptes et impôts, expliqués simplement</small></a>
 <nav aria-label="Menu principal"><a href="./#blog" aria-current="page">Le blog</a><a href="associations.html">Associations</a><a href="./#outils">Outils</a><a href="./#chiffres">Chiffres utiles</a><a href="./#apropos">À propos</a><a class="tel" href="#contact">Écrire</a></nav>
 </div></header>
 <main>
-<article class="post" id="frais-kilometriques-benevole"><header><div class="in"><a class="retour" href="./#simulateurs">Tous les outils</a><h1>Frais kilométriques d’un bénévole : remboursement ou réduction d’impôt ?</h1><p>Calculez vos frais de voiture au barème fiscal, puis ce qu’ils rapportent si vous y renoncez au profit de l’association.</p><p style="font-size:15px;margin-top:16px">Outil gratuit, publié le <time datetime="2026-12-22">22 décembre 2026</time></p><svg class="ico" viewBox="0 0 120 120" width="150" height="150" aria-hidden="true" focusable="false"><defs><linearGradient id="g-km" gradientUnits="userSpaceOnUse" x1="10" y1="10" x2="110" y2="110"><stop offset="0" stop-color="#7d5f2c"/><stop offset=".4" stop-color="#c29a52"/><stop offset=".7" stop-color="#8f6f38"/><stop offset="1" stop-color="#b8975a"/></linearGradient></defs><g fill="none" stroke="url(#g-km)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M40 104L52 16M80 104L68 16"/><path d="M60 28v10M60 52v12M60 78v14"/></g></svg></div></header>
-<div class="cadre"><div class="corps"><p>Changez les chiffres : le résultat se met à jour tout seul. Le calcul se fait dans votre navigateur, rien n’est enregistré.</p>
+<article class="post" id="frais-kilometriques-benevole"><header><div class="in"><a class="retour" href="./#simulateurs">Tous les outils</a><h1>Frais kilométriques d’un bénévole : remboursement ou réduction d’impôt ?</h1><p>Calculez vos frais de voiture au barème fiscal, puis ce qu’ils rapportent si vous y renoncez au profit de l’association.</p><p style="font-size:15px;margin-top:16px">Outil gratuit, publié le <time datetime="2026-12-22">22 décembre 2026</time></p><svg class="ico" viewBox="0 0 120 120" width="150" height="150" aria-hidden="true" focusable="false"><defs><linearGradient id="g-km" gradientUnits="userSpaceOnUse" x1="10" y1="10" x2="110" y2="110"><stop offset="0" stop-color="#7d5f2c"/><stop offset=".4" stop-color="#c29a52"/><stop offset=".7" stop-color="#8f6f38"/><stop offset="1" stop-color="#b8975a"/></linearGradient></defs><g fill="none" stroke="url(#g-km)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M40 104L52 16M80 104L68 16"/><path d="M60 28v10M60 52v12M60 78v14"/></g></svg></div></header>
+<div class="cadre"><div class="corps"><p>Changez les chiffres : le résultat se met à jour tout seul. Le calcul se fait dans votre navigateur, rien n’est enregistré.</p>
 <div class="outils solo"><div id="outil-km" tabindex="-1"><h3>Indemnités kilométriques</h3>
 <div class="ch">
 <div><label for="ik-cv">Puissance fiscale de la voiture</label><select id="ik-cv"><option value="3">3 CV et moins</option><option value="4">4 CV</option><option value="5" selected>5 CV</option><option value="6">6 CV</option><option value="7">7 CV et plus</option></select></div>
 <div><label for="ik-km">Kilomètres parcourus dans l’année pour l’activité</label><input id="ik-km" type="number" inputmode="numeric" min="0" max="200000" step="1" value="4000"></div>
-<label class="co" for="ik-el"><input type="checkbox" id="ik-el"><span>Voiture 100 % électrique</span></label>
+<label class="co" for="ik-el"><input type="checkbox" id="ik-el"><span>Voiture 100 % électrique</span></label>
 <label class="co" for="ik-be"><input type="checkbox" id="ik-be"><span>Je suis bénévole et je renonce au remboursement</span></label>
 </div>
 <div class="rs" aria-live="polite"><b id="ik-r"></b><span id="ik-t"></span></div>
 <small>Barème fiscal 2026 des voitures, inchangé depuis 2023. Il faut utiliser son propre véhicule et noter ses trajets.</small></div></div>
 <h2>Deux choix pour le bénévole</h2>
-<ul><li><b>Être remboursé</b> : l’association paie les frais sur justificatifs, par exemple au barème kilométrique.</li><li><b>Renoncer au remboursement</b> : les frais deviennent un don. Si l’association peut délivrer des reçus fiscaux, le bénévole a droit à 66 % de réduction d’impôt sur ce montant.</li></ul>
+<ul><li><b>Être remboursé</b> : l’association paie les frais sur justificatifs, par exemple au barème kilométrique.</li><li><b>Renoncer au remboursement</b> : les frais deviennent un don. Si l’association peut délivrer des reçus fiscaux, le bénévole a droit à 66 % de réduction d’impôt sur ce montant.</li></ul>
 <h2>Ce qu’il faut pour que ce soit un don</h2>
-<ul><li>Des frais réellement engagés pour l’activité de l’association, avec la liste des trajets : date, motif, kilomètres.</li><li>Un écrit du bénévole qui renonce au remboursement, par exemple une phrase sur sa note de frais.</li><li>Un reçu fiscal délivré par l’association, qui garde les justificatifs.</li></ul>
+<ul><li>Des frais réellement engagés pour l’activité de l’association, avec la liste des trajets : date, motif, kilomètres.</li><li>Un écrit du bénévole qui renonce au remboursement, par exemple une phrase sur sa note de frais.</li><li>Un reçu fiscal délivré par l’association, qui garde les justificatifs.</li></ul>
 <h2>Exemple</h2>
-<p>Avec une voiture de 5 CV et 4 000 km dans l’année pour l’association, les frais au barème atteignent 2 544 €. Si le bénévole y renonce, il a droit à 1 679 € de réduction d’impôt. Cochez la case « bénévole » dans l’outil pour faire le calcul.</p>
+<p>Avec une voiture de 5 CV et 4 000 km dans l’année pour l’association, les frais au barème atteignent 2 544 €. Si le bénévole y renonce, il a droit à 1 679 € de réduction d’impôt. Cochez la case « bénévole » dans l’outil pour faire le calcul.</p>
 <h2>Questions fréquentes</h2>
-<h3>Le barème est-il le même pour une voiture électrique ?</h3>
-<p>Non : il est majoré de 20 % pour une voiture 100 % électrique. Cochez la case correspondante.</p>
-<h3>Et pour les trajets domicile-travail du bénévole ?</h3>
+<h3>Le barème est-il le même pour une voiture électrique ?</h3>
+<p>Non : il est majoré de 20 % pour une voiture 100 % électrique. Cochez la case correspondante.</p>
+<h3>Et pour les trajets domicile-travail du bénévole ?</h3>
 <p>Seuls comptent les trajets faits pour l’activité de l’association.</p>
-<p class="src">Les autres outils gratuits : <a href="associations.html">le guide des associations</a> et <a href="./#simulateurs">tous les simulateurs</a>. Ces outils donnent des estimations et des repères généraux. Votre situation peut être différente.</p>
-<div class="suite"><a class="btn" href="associations.html">Le guide des associations</a><a class="retour" href="recu-fiscal-association.html">Lire aussi : Reçu fiscal : qui peut en délivrer, et comment le remplir ?</a></div></div></div></article>
+<p class="src">Les autres outils gratuits : <a href="associations.html">le guide des associations</a> et <a href="./#simulateurs">tous les simulateurs</a>. Ces outils donnent des estimations et des repères généraux. Votre situation peut être différente.</p>
+<div class="suite"><a class="btn" href="associations.html">Le guide des associations</a><a class="retour" href="recu-fiscal-association.html">Lire aussi : Reçu fiscal : qui peut en délivrer, et comment le remplir ?</a></div></div></div></article>
 <section class="band ct" id="contact"><div class="ros" aria-hidden="true"><canvas></canvas><canvas></canvas></div><div class="in"><div><h2>Écrire à Arlevis</h2><p style="margin-top:16px">Une erreur dans un article, une question, un sujet que vous aimeriez lire ? Écrivez, chaque message est lu.</p><p style="margin-top:12px"><b>Vous cherchez un directeur financier, un responsable financier, un contrôleur de gestion, ou même un expert-comptable pour votre association ?</b> Écrivez-nous : nous pouvons vous mettre en relation avec des professionnels du secteur associatif.</p></div>
 <div style="align-self:center"><a class="mail" href="mailto:contact@arlevis.fr">contact@arlevis.fr</a></div></div></section>
 </main>

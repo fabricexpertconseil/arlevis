@@ -134,34 +134,35 @@ input[type=text],input[type=email],select,textarea{width:100%;min-height:50px;pa
 footer{background:#0b0b0c;color:#f6f4ef;border-top:1px solid #ffffff2b;padding:36px max(5vw,16px);font-size:15px}footer .in{display:flex;flex-wrap:wrap;gap:16px 48px;justify-content:space-between}footer p{max-width:60ch}
 @media(min-width:900px){.ct .in{grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:64px}}
 .ct{border-top:1px solid #ffffff2b}.ct .mail{font:400 clamp(30px,4.4vw,58px)/1.1 "Bodoni Moda",Didot,Georgia,serif;color:#cfb07a;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.15em;overflow-wrap:anywhere}.ct .mail:hover{text-decoration-thickness:3px}</style>
+<link rel="stylesheet" href="articles.css">
 <header><div class="in">
 <a class="brand" href="./#accueil">Arlevis<small>Comptes et impôts, expliqués simplement</small></a>
 <nav aria-label="Menu principal"><a href="./#blog" aria-current="page">Le blog</a><a href="associations.html">Associations</a><a href="./#outils">Outils</a><a href="./#chiffres">Chiffres utiles</a><a href="./#apropos">À propos</a><a class="tel" href="#contact">Écrire</a></nav>
 </div></header>
 <main>
-<article class="post" id="calcul-reduction-impot-don-association"><header><div class="in"><a class="retour" href="./#simulateurs">Tous les outils</a><h1>Calcul de la réduction d’impôt pour un don à une association</h1><p>66 % du don en général, 75 % pour l’aide aux personnes en difficulté. Calculez ce que le don coûte vraiment.</p><p style="font-size:15px;margin-top:16px">Outil gratuit, publié le <time datetime="2026-12-22">22 décembre 2026</time></p><svg class="ico" viewBox="0 0 120 120" width="150" height="150" aria-hidden="true" focusable="false"><defs><linearGradient id="g-dons" gradientUnits="userSpaceOnUse" x1="10" y1="10" x2="110" y2="110"><stop offset="0" stop-color="#7d5f2c"/><stop offset=".4" stop-color="#c29a52"/><stop offset=".7" stop-color="#8f6f38"/><stop offset="1" stop-color="#b8975a"/></linearGradient></defs><g fill="none" stroke="url(#g-dons)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M60 96S20 72 20 44c0-12 9-22 21-22 9 0 15 5 19 12 4-7 10-12 19-12 12 0 21 10 21 22 0 28-40 52-40 52z"/></g></svg></div></header>
-<div class="cadre"><div class="corps"><p>Changez les chiffres : le résultat se met à jour tout seul. Le calcul se fait dans votre navigateur, rien n’est enregistré.</p>
+<article class="post" id="calcul-reduction-impot-don-association"><header><div class="in"><a class="retour" href="./#simulateurs">Tous les outils</a><h1>Calcul de la réduction d’impôt pour un don à une association</h1><p>66 % du don en général, 75 % pour l’aide aux personnes en difficulté. Calculez ce que le don coûte vraiment.</p><p style="font-size:15px;margin-top:16px">Outil gratuit, publié le <time datetime="2026-12-22">22 décembre 2026</time></p><svg class="ico" viewBox="0 0 120 120" width="150" height="150" aria-hidden="true" focusable="false"><defs><linearGradient id="g-dons" gradientUnits="userSpaceOnUse" x1="10" y1="10" x2="110" y2="110"><stop offset="0" stop-color="#7d5f2c"/><stop offset=".4" stop-color="#c29a52"/><stop offset=".7" stop-color="#8f6f38"/><stop offset="1" stop-color="#b8975a"/></linearGradient></defs><g fill="none" stroke="url(#g-dons)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M60 96S20 72 20 44c0-12 9-22 21-22 9 0 15 5 19 12 4-7 10-12 19-12 12 0 21 10 21 22 0 28-40 52-40 52z"/></g></svg></div></header>
+<div class="cadre"><div class="corps"><p>Changez les chiffres : le résultat se met à jour tout seul. Le calcul se fait dans votre navigateur, rien n’est enregistré.</p>
 <div class="outils solo"><div id="outil-don" tabindex="-1"><h3>Don à une association</h3>
 <div class="ch">
 <div><label for="do-m">Montant donné dans l’année, en euros</label><input id="do-m" type="number" inputmode="numeric" min="0" max="1000000" step="1" value="500"></div>
 <div><label for="do-t">Type d’association</label><select id="do-t"><option value="66">Association d’intérêt général</option><option value="75">Aide aux personnes en difficulté</option></select></div>
 </div>
 <div class="rs" aria-live="polite"><b id="do-r"></b><span id="do-x"></span></div>
-<small>Pour un particulier imposable en France. La limite est de 20 % du revenu imposable, le surplus se reporte sur les cinq années suivantes.</small></div></div>
+<small>Pour un particulier imposable en France. La limite est de 20 % du revenu imposable, le surplus se reporte sur les cinq années suivantes.</small></div></div>
 <h2>La règle pour un particulier</h2>
-<ul><li><b>66 % du don</b> pour une association d’intérêt général, dans la limite de 20 % du revenu imposable. Ce qui dépasse se reporte sur les cinq années suivantes.</li><li><b>75 % jusqu’à 2 000 €</b> de dons par an pour les associations qui fournissent des repas, des soins ou un logement aux personnes en difficulté, ou qui aident les victimes de violences conjugales. Au-delà, 66 %.</li></ul>
-<p>Il faut un reçu fiscal de l’association, et que celle-ci ait le droit d’en délivrer. <a href="recu-fiscal-association.html">Qui peut délivrer un reçu fiscal ?</a></p>
+<ul><li><b>66 % du don</b> pour une association d’intérêt général, dans la limite de 20 % du revenu imposable. Ce qui dépasse se reporte sur les cinq années suivantes.</li><li><b>75 % jusqu’à 2 000 €</b> de dons par an pour les associations qui fournissent des repas, des soins ou un logement aux personnes en difficulté, ou qui aident les victimes de violences conjugales. Au-delà, 66 %.</li></ul>
+<p>Il faut un reçu fiscal de l’association, et que celle-ci ait le droit d’en délivrer. <a href="recu-fiscal-association.html">Qui peut délivrer un reçu fiscal ?</a></p>
 <h2>Exemple</h2>
-<p>Un don de 500 € à une association d’intérêt général donne 330 € de réduction d’impôt. Le don ne coûte donc que 170 € au donateur. C’est un argument fort à mettre dans vos appels aux dons.</p>
-<h2>Et pour une entreprise ?</h2>
-<p>Une entreprise a droit à 60 % du don en réduction d’impôt, dans la limite de 20 000 € ou de 0,5 % de son chiffre d’affaires si c’est plus. <a href="demander-subvention-association.html">Le mécénat d’entreprise</a>.</p>
+<p>Un don de 500 € à une association d’intérêt général donne 330 € de réduction d’impôt. Le don ne coûte donc que 170 € au donateur. C’est un argument fort à mettre dans vos appels aux dons.</p>
+<h2>Et pour une entreprise ?</h2>
+<p>Une entreprise a droit à 60 % du don en réduction d’impôt, dans la limite de 20 000 € ou de 0,5 % de son chiffre d’affaires si c’est plus. <a href="demander-subvention-association.html">Le mécénat d’entreprise</a>.</p>
 <h2>Questions fréquentes</h2>
-<h3>La cotisation d’adhérent donne-t-elle droit à la réduction ?</h3>
+<h3>La cotisation d’adhérent donne-t-elle droit à la réduction ?</h3>
 <p>Seulement si elle ne donne pas droit à une vraie contrepartie, comme un cours ou un accès à des services. Une cotisation de simple membre peut ouvrir droit à la réduction.</p>
-<h3>Quand le donateur profite-t-il de la réduction ?</h3>
+<h3>Quand le donateur profite-t-il de la réduction ?</h3>
 <p>L’année suivant le don, sur son impôt sur le revenu, avec une avance versée en janvier pour certains dons déjà déclarés. <a href="dons-fin-annee.html">Le calendrier des dons</a>.</p>
-<p class="src">Les autres outils gratuits : <a href="associations.html">le guide des associations</a> et <a href="./#simulateurs">tous les simulateurs</a>. Ces outils donnent des estimations et des repères généraux. Votre situation peut être différente.</p>
-<div class="suite"><a class="btn" href="associations.html">Le guide des associations</a><a class="retour" href="recu-fiscal-association.html">Lire aussi : Reçu fiscal : qui peut en délivrer, et comment le remplir ?</a></div></div></div></article>
+<p class="src">Les autres outils gratuits : <a href="associations.html">le guide des associations</a> et <a href="./#simulateurs">tous les simulateurs</a>. Ces outils donnent des estimations et des repères généraux. Votre situation peut être différente.</p>
+<div class="suite"><a class="btn" href="associations.html">Le guide des associations</a><a class="retour" href="recu-fiscal-association.html">Lire aussi : Reçu fiscal : qui peut en délivrer, et comment le remplir ?</a></div></div></div></article>
 <section class="band ct" id="contact"><div class="ros" aria-hidden="true"><canvas></canvas><canvas></canvas></div><div class="in"><div><h2>Écrire à Arlevis</h2><p style="margin-top:16px">Une erreur dans un article, une question, un sujet que vous aimeriez lire ? Écrivez, chaque message est lu.</p><p style="margin-top:12px"><b>Vous cherchez un directeur financier, un responsable financier, un contrôleur de gestion, ou même un expert-comptable pour votre association ?</b> Écrivez-nous : nous pouvons vous mettre en relation avec des professionnels du secteur associatif.</p></div>
 <div style="align-self:center"><a class="mail" href="mailto:contact@arlevis.fr">contact@arlevis.fr</a></div></div></section>
 </main>
